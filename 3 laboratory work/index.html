@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Визуализация DOM-дерева</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="main">
+        <div class="left">
+          <textarea id="htmlInput" spellcheck="false"></textarea>
+          <div class="btn-wrap">
+            <button id="renderBtn">Отобразить DOM</button>
+          </div>
+        </div>
+        <div id="tree" class="tree"></div>
+      </div>
+      <span id="errorMsg" class="error"></span>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
