@@ -98,6 +98,7 @@ function buildNode(node) {
     if (!text.trim()) return null;
 
     const li = document.createElement("li");
+    li.className = "leaf";
     const span = document.createElement("span");
     span.className = "node-text";
     span.textContent = "#text " + text.trim();
@@ -108,6 +109,7 @@ function buildNode(node) {
   // 3) Комментарий
   if (node.nodeType === Node.COMMENT_NODE) {
     const li = document.createElement("li");
+    li.className = "leaf";
     const span = document.createElement("span");
     span.className = "node-comment";
     span.textContent = "#comment " + node.data.trim();
