@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 12px;
+  background: #fff;
+  color: #222;
+  font-size: 15px;
+}
+
+.container {
+  width: 100%;
+  max-width: 760px;
+}
+
+/* Две колонки: слева textarea с кнопкой, справа дерево */
+.main {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.left {
+  flex: 0 0 62%;
+  max-width: 62%;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  height: 270px;
+  padding: 6px 8px;
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #222;
+  background: #fff;
+  border: 1px solid #a0a0a0;
+  border-radius: 0;
+  resize: vertical;
+  outline: none;
+}
+
+/* Кнопка под полем, прижата вправо */
+.btn-wrap {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+button {
+  padding: 3px 10px;
+  background: #f0f0f0;
+  color: #222;
+  border: 1px solid #8a8a8a;
+  border-radius: 3px;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1.4;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e6e6e6;
+}
+
+/* Правая колонка: дерево */
+.tree {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding-top: 4px;
+  font-size: 14px;
+}
+
+.tree ul {
+  list-style-type: disc;
+  margin: 0;
+  padding-left: 20px;
+}
+
+.tree ul ul {
+  list-style-type: circle;
+}
+
+.tree ul ul ul {
+  list-style-type: square;
+}
+
+.tree ul ul ul ul {
+  list-style-type: square;
+}
+
+.tree ul ul ul ul ul {
+  list-style-type: square;
+}
+
+.tree li {
+  margin: 1px 0;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+/* Узлы #text и #comment — без маркера списка, но с сохранением отступа */
+.tree li.leaf {
+  list-style-type: none;
+}
+
+.node-tag,
+.node-text,
+.node-comment {
+  font-weight: normal;
+}
+
+/* Сообщение об ошибке */
+.error {
+  display: block;
+  margin-top: 10px;
+  color: #c0392b;
+  font-weight: 500;
+}
